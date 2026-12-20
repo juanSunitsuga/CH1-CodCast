@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+
+# Fastlane / CocoaPods / Carthage (not used today; cheap to keep out)
+Pods/
+Carthage/Build/
+fastlane/report.xml
+
+# Project instructions for Claude Code, kept local
+CLAUDE.md
